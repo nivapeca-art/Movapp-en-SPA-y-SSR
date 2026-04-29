@@ -1,0 +1,30 @@
+.detalle-container {
+  padding: 30px;
+}
+.titulo {
+  margin-bottom: 20px;
+}
+/*GRID*/
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr; 
+  gap: 30px;
+  align-items: start;
+}
+/*Imagen*/
+.detalle-grid img {
+  width: 100%;
+  border-radius: 12px;
+}
+/*Info*/
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/*Texto */
+.info p {
+  color: #ccc;
+  line-height: 1.5;
+}

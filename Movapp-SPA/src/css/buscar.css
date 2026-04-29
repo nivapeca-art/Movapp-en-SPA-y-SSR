@@ -1,0 +1,47 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px;
+  margin: 20px;
+}
+/* Fichas */
+.card {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+/* Fichas imagenes */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+/* Fichas al hacer hover */
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+/* Buscador */
+.buscador-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 18px;
+  border: none;
+  outline: none;
+  border-radius: 25px;
+  background: #1c1c2b;
+  color: white;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-left: 30px;
+}
+/* placeholder */
+.buscador-input::placeholder {
+  color: #aaa;
+}
+/* efecto al enfocar */
+.buscador-input:focus {
+  background: #2a2a40;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transform: scale(1.02);
+}

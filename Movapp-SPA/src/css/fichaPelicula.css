@@ -1,0 +1,36 @@
+.movie-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+}
+/*Imagen por ficha de pelicula*/
+.movie-card img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+/*Hover en imagen por ficha de pelicula*/
+.movie-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(0.4); /*Para oscurecer la imagen*/
+}
+/*Overlay*/
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+/*Overlay imagen por ficha de pelicula*/
+.movie-card:hover .overlay {
+  opacity: 1;
+}
+/*Reducir el texto de la imagen al hacer hover sobre la imagen*/
+.descripcion {
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* 👈 número de líneas */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
